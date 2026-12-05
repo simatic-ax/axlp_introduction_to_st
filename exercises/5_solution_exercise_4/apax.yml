@@ -7,7 +7,7 @@ variables:
   APAX_BUILD_ARGS:
     - "--debug" # Generate debug information for target "1500"
 devDependencies:
-  "@ax/sdk": 2510.22.0
+  "@ax/sdk": 2510.22.1
 dependencies:
   "@ax/system-timer": 10.5.2
 catalogs:
